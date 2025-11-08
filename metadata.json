@@ -1,0 +1,5 @@
+{
+  "name": "Pronóstico de HCG Positivas",
+  "description": "Una aplicación para predecir el conteo semanal de pruebas HCG positivas en una clínica, basada en datos demográficos del paciente. Este MVP simula la funcionalidad de predicción.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,5 @@
+export const MARITAL_STATUSES: string[] = ['Soltera', 'Casada', 'Conviviente', 'Divorciada', 'Viuda'];
+export const DISTRICTS: string[] = ['Ancón', 'Ate', 'Barranco', 'Breña', 'Carabayllo', 'Chaclacayo', 'Chorrillos', 'Cieneguilla', 'Comas', 'El Agustino', 'Independencia', 'Jesús María', 'La Molina', 'La Victoria', 'Lince', 'Los Olivos', 'Lurigancho', 'Lurín', 'Magdalena del Mar', 'Miraflores', 'Pachacámac', 'Pucusana', 'Pueblo Libre', 'Puente Piedra', 'Punta Hermosa', 'Punta Negra', 'Rímac', 'San Bartolo', 'San Borja', 'San Isidro', 'San Juan de Lurigancho', 'San Juan de Miraflores', 'San Luis', 'San Martín de Porres', 'San Miguel', 'Santa Anita', 'Santa María del Mar', 'Santa Rosa', 'Santiago de Surco', 'Surquillo', 'Villa El Salvador', 'Villa María del Triunfo'];
+export const INSURANCES: string[] = ['EsSalud', 'SIS', 'Rimac Seguros', 'Pacífico Seguros', 'Mapfre', 'Sanitas', 'La Positiva'];
+export const DAYS_OF_WEEK: string[] = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
+export const VISIT_REASONS: string[] = ['Control de Fertilidad', 'Sospecha de Embarazo', 'Seguimiento', 'Chequeo Rutinario', 'Consulta de Emergencia'];
